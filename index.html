@@ -1,65 +1,109 @@
 <!DOCTYPE html>
 <html lang="ja">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>トレードひといき</title>
-  <style>
-    * { box-sizing: border-box; margin: 0; padding: 0; }
-    body {
-      font-family: -apple-system, 'Helvetica Neue', sans-serif;
-      background: #f5f8ff;
-      color: #212121;
-      min-height: 100vh;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      justify-content: center;
-      padding: 48px 24px;
-      text-align: center;
-    }
-    .emoji { font-size: 72px; margin-bottom: 24px; }
-    h1 { font-size: 28px; font-weight: 300; margin-bottom: 12px; letter-spacing: 0.02em; }
-    .subtitle {
-      font-size: 16px;
-      color: #666;
-      max-width: 400px;
-      line-height: 1.7;
-      margin-bottom: 48px;
-    }
-    .badge {
-      display: inline-block;
-      background: #000;
-      color: #fff;
-      border-radius: 12px;
-      padding: 14px 28px;
-      font-size: 15px;
-      font-weight: 500;
-      text-decoration: none;
-      margin-bottom: 48px;
-    }
-    .links {
-      display: flex;
-      gap: 24px;
-      font-size: 13px;
-    }
-    .links a { color: #888; text-decoration: underline; }
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>トレードひといき【公式サイト】｜エントリー前に、AIと環境認識する</title>
+<meta name="description" content="エントリー前に、AIと環境認識するiPhoneアプリ。まず自分でチャートの向きと位置を選び、そのあとAIが画像から読み取ったことを並べます。売買の方向は出しません。">
+<link rel="canonical" href="https://tradehitoiki-site.sugimon.workers.dev/">
+<meta property="og:site_name" content="トレードひといき">
+<meta property="og:title" content="トレードひといき｜エントリー前に、AIと環境認識する">
+<meta property="og:description" content="エントリー前に、AIと環境認識するiPhoneアプリ。まず自分でチャートの向きと位置を選び、そのあとAIが画像から読み取ったことを並べます。売買の方向は出しません。">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:url" content="https://tradehitoiki-site.sugimon.workers.dev/">
+<meta property="og:image" content="https://tradehitoiki-site.sugimon.workers.dev/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="エントリー前に、AIと環境認識する。トレードひといき">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" sizes="192x192" href="/icon-192.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"トレードひといき","alternateName":"トレードひといき 公式サイト","url":"https://tradehitoiki-site.sugimon.workers.dev/"}</script>
+<style>
+:root{--bg:#F4F6FA;--main:#1F3B70;--ink:#16213A}
+*{margin:0;box-sizing:border-box}
+body{background:var(--bg);color:var(--ink);font-family:-apple-system,"Hiragino Sans","Noto Sans JP",sans-serif;font-size:16px;line-height:1.8;-webkit-text-size-adjust:100%}
+.wrap{width:100%;max-width:1040px;margin:0 auto;padding:0 24px}
+.hero{min-height:100vh;min-height:100svh;display:flex;flex-direction:column}
+.hero::before,.hero::after{content:"";position:absolute;left:0;right:0;z-index:-1;background:radial-gradient(ellipse var(--rx) var(--ry) at var(--cx) var(--cy),rgba(31,59,112,0.4200) 0.0%,rgba(31,59,112,0.4128) 8.3%,rgba(31,59,112,0.3919) 16.7%,rgba(31,59,112,0.3585) 25.0%,rgba(31,59,112,0.3150) 33.3%,rgba(31,59,112,0.2644) 41.7%,rgba(31,59,112,0.2100) 50.0%,rgba(31,59,112,0.1556) 58.3%,rgba(31,59,112,0.1050) 66.7%,rgba(31,59,112,0.0615) 75.0%,rgba(31,59,112,0.0281) 83.3%,rgba(31,59,112,0.0072) 91.7%,rgba(31,59,112,0.0000) 100.0%)}
+.hero::before{top:0;bottom:0;--cy:100%;--ry:52%} .hero::after{top:100%;height:200px;--cy:0%;--ry:200px}
+.hero{position:relative;z-index:0;--rx:150%;--cx:80%}
+main{position:relative;z-index:1} main section:first-child{padding-top:210px}
+h1 .name{padding-top:28px;font-weight:600;font-size:17px;line-height:1.8}
+.hero .wrap{flex:1;display:flex;flex-direction:column}
+h1{flex:1;display:flex;flex-direction:column;font-size:16px}
+h1 .t{margin:auto 0;padding-bottom:9vh;font-size:clamp(34px,9.6vw,84px);line-height:1.4;letter-spacing:-.01em;font-weight:700}
+h1 span,h2 span{display:block;white-space:nowrap} h1 .m{color:var(--main)}
+section{padding:92px 0}
+h2{font-size:22px;line-height:1.5;font-weight:600;margin-bottom:14px}
+p{text-wrap:pretty} p+p{margin-top:10px}
+.s{font-size:13px;line-height:1.7;opacity:.8}
+figure{margin-top:28px;border:1px solid rgba(31,59,112,.18);border-radius:22px;padding:20px}
+figcaption{font-size:13px;line-height:1.7;opacity:.8;margin-top:14px}
+table{width:100%;border-collapse:collapse;font-size:15px;line-height:1.5} th{font-weight:400;text-align:left}
+.ai td,.ai th{padding:11px 0;border-bottom:1px solid rgba(31,59,112,.12)} .ai td{font-weight:600} .ai td+td{font-weight:400;text-align:right}
+.ai th,.ai td{white-space:nowrap} .ai th:first-child{width:5.6em} .ai thead th{width:auto;font-size:13px;line-height:1.4;vertical-align:bottom;padding-top:0} .ai thead th:last-child{text-align:right;width:auto}
+.ai .d{color:var(--main)}
+.rep{table-layout:fixed;border-collapse:separate;border-spacing:4px;font-size:13px} .rep th:first-child{width:6.3em;line-height:1.35} .rep thead th{text-align:center;font-weight:400}
+.rep td{height:40px;border-radius:6px;background:rgba(31,59,112,.06)} .rep .a{background:rgba(31,59,112,.28)} .rep .b{background:var(--main)}
+.go{padding-bottom:72px} .btn{margin-top:28px}
+.btn{display:flex;width:fit-content;max-width:100%;align-items:center;justify-content:center;min-height:60px;padding:14px 24px;border-radius:16px;background:var(--main);color:var(--bg);font-weight:700;font-size:17px;line-height:1.4;text-decoration:none}
+.btn:focus-visible,a:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.go .s{margin-top:14px}
+.more{margin-top:18px;font-size:15px} .more a{color:var(--main);display:inline-flex;align-items:center;min-height:44px}
+footer{padding:28px 0 40px;font-size:13px;line-height:1.7}
+footer nav{display:flex;flex-wrap:wrap;gap:0 22px;margin-top:8px}
+footer a{color:var(--main);display:inline-flex;align-items:center;min-height:44px}
+@media(max-width:359px){.btn{font-size:15px;padding:14px 6px;width:100%}}
+@media(min-width:800px){
+ .hero{--rx:62%;--cx:100%} .hero::before{--ry:85%}
+ .name{font-size:20px;padding-top:36px}
+ section{padding:104px 0}
+ .two{display:grid;grid-template-columns:1fr 1.15fr;gap:64px;align-items:center} .two figure{margin:0}
+ h2{font-size:28px} .btn{font-size:19px;padding:14px 40px}
+}
+</style>
 </head>
 <body>
-  <div class="emoji">🧘</div>
-  <h1>トレードひといき</h1>
-  <p class="subtitle">
-    トレード中に届く、ひとことの問いかけ。<br>
-    感情で動く前に、一度立ち止まれる。
-  </p>
-  <a class="badge" href="https://apps.apple.com/jp/app/id6785926075">
-    ▶ App Store で入手
-  </a>
-  <div class="links">
-    <a href="./privacy.html">プライバシーポリシー</a>
-    <a href="./terms.html">利用規約</a>
-    <a href="./support.html">お問い合わせ</a>
-  </div>
+<header class="hero"><div class="wrap">
+<h1><span class="name">トレードひといき</span><span class="t"><span>エントリー前に、</span><span class="m">AIと環境認識する</span></span></h1>
+</div></header>
+<main>
+<section><div class="wrap two">
+<div><h2><span>AIが、時間足ごとの</span><span>流れを並べる</span></h2>
+<p>取り返したいとき。飛び乗りそうなとき。そのエントリーの前に、いまの流れと価格の位置を確かめます。これが環境認識です。</p>
+<p>まず自分で向きと位置を選び、そのあとAIが、画像から読み取ったことを並べます。買い・売り・様子見を決めるのは、あなたです。</p></div>
+<figure><table class="ai"><thead><tr><th scope="col">時間足</th><th scope="col">流れ</th><th scope="col">高値と安値の<br>間の位置</th></tr></thead><tbody>
+<tr><th scope="row">月足</th><td>上昇波の中</td><td>真ん中</td></tr>
+<tr><th scope="row">週足</th><td>上昇波の中</td><td>真ん中</td></tr>
+<tr><th scope="row">日足</th><td>上昇波の中</td><td>下寄り</td></tr>
+<tr><th scope="row">4時間足</th><td class="d">下降波の中</td><td>下寄り</td></tr>
+</tbody></table>
+<figcaption>日経225の4枚を読んだ結果の一部（2026年10月）。1枚なら、その時間足だけを読みます。</figcaption></figure>
+</div></section>
+<section><div class="wrap two">
+<div><h2><span>レポートで、</span><span>トレーダーの自分を知る</span></h2>
+<p>相場の時間に、「今、感情で入ろうとしていませんか？」のような問いが通知で届きます。答えるのは数秒です。</p>
+<p>「危なかった」と答えた曜日と時間帯を、週次・月次のレポートで見返せます。問いかけと記録は無料、レポートは有料プランの機能です。</p></div>
+<figure><table class="rep" role="img" aria-label="レポートの見本。架空の記録。火曜の21〜1時がいちばん濃い"><thead><tr><th></th><th>月</th><th>火</th><th>水</th><th>木</th><th>金</th></tr></thead><tbody>
+<tr><th scope="row">東京<br>9〜15時</th><td></td><td class="a"></td><td></td><td></td><td></td></tr>
+<tr><th scope="row">欧州<br>15〜21時</th><td></td><td></td><td class="a"></td><td></td><td></td></tr>
+<tr><th scope="row">欧米の重なり<br>21〜1時</th><td></td><td class="b"></td><td></td><td class="a"></td><td></td></tr>
+</tbody></table>
+<figcaption>色が濃いほど、「危なかった」などの答えが多い時間帯（見本・架空の記録）</figcaption></figure>
+</div></section>
+<section class="go"><div class="wrap">
+<h2><span>チャート1枚から、</span><span>無料で始められる</span></h2>
+<p>アカウントの登録はいりません。画像は、同意して押したときだけAIに送ります。</p>
+<a class="btn" href="https://apps.apple.com/jp/app/id6785926075">チャートを1枚、無料でAIに見せる</a>
+<p class="s">無料は月3枚まで。App Store を開きます（iPhone用）</p>
+<p class="more"><a href="about">料金と、くわしい説明を見る</a></p>
+</div></section>
+</main>
+<footer><div class="wrap">
+<p>トレードひといきは、投資の助言や売買の推奨を行うものではありません。AIの読み取りは、間違うことがあります。売買の判断はご自身で行ってください。</p>
+<nav><a href="https://tradehitoiki-site.sugimon.workers.dev/support">サポート</a><a href="https://tradehitoiki-site.sugimon.workers.dev/privacy">プライバシーポリシー</a><a href="https://tradehitoiki-site.sugimon.workers.dev/terms">利用規約</a></nav>
+</div></footer>
 </body>
 </html>

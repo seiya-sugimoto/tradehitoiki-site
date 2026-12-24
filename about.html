@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>料金とくわしい説明｜トレードひといき</title>
+<meta name="description" content="トレードひといきの使い方、AIの環境認識と週次・月次レポートの中身、料金、よくある質問をまとめました。買い・売りの方向は出しません。">
+<link rel="canonical" href="https://tradehitoiki-site.sugimon.workers.dev/about">
+<meta property="og:site_name" content="トレードひといき">
+<meta property="og:title" content="料金とくわしい説明｜トレードひといき">
+<meta property="og:description" content="トレードひといきの使い方、AIの環境認識と週次・月次レポートの中身、料金、よくある質問をまとめました。買い・売りの方向は出しません。">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:url" content="https://tradehitoiki-site.sugimon.workers.dev/about">
+<meta property="og:image" content="https://tradehitoiki-site.sugimon.workers.dev/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="エントリー前に、AIと環境認識する。トレードひといき">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" sizes="192x192" href="/icon-192.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<style>
+:root{--bg:#F4F6FA;--main:#1F3B70;--ink:#16213A}
+*{margin:0;box-sizing:border-box}
+body{background:var(--bg);color:var(--ink);font-family:-apple-system,"Hiragino Sans","Noto Sans JP",sans-serif;font-size:16px;line-height:1.8;-webkit-text-size-adjust:100%}
+.wrap{width:100%;max-width:1040px;margin:0 auto;padding:0 24px}
+.hero{min-height:100vh;min-height:100svh;display:flex;flex-direction:column}
+.hero::before,.hero::after{content:"";position:absolute;left:0;right:0;z-index:-1;background:radial-gradient(ellipse var(--rx) var(--ry) at var(--cx) var(--cy),rgba(31,59,112,0.4200) 0.0%,rgba(31,59,112,0.4128) 8.3%,rgba(31,59,112,0.3919) 16.7%,rgba(31,59,112,0.3585) 25.0%,rgba(31,59,112,0.3150) 33.3%,rgba(31,59,112,0.2644) 41.7%,rgba(31,59,112,0.2100) 50.0%,rgba(31,59,112,0.1556) 58.3%,rgba(31,59,112,0.1050) 66.7%,rgba(31,59,112,0.0615) 75.0%,rgba(31,59,112,0.0281) 83.3%,rgba(31,59,112,0.0072) 91.7%,rgba(31,59,112,0.0000) 100.0%)}
+.hero::before{top:0;bottom:0;--cy:100%;--ry:52%} .hero::after{top:100%;height:200px;--cy:0%;--ry:200px}
+.hero{position:relative;z-index:0;--rx:150%;--cx:80%}
+main{position:relative;z-index:1} main section:first-child{padding-top:210px}
+h1 .name{padding-top:28px;font-weight:600;font-size:17px;line-height:1.8}
+.hero .wrap{flex:1;display:flex;flex-direction:column}
+h1{flex:1;display:flex;flex-direction:column;font-size:16px}
+h1 .t{margin:auto 0;padding-bottom:9vh;font-size:clamp(34px,9.6vw,84px);line-height:1.4;letter-spacing:-.01em;font-weight:700}
+h1 span,h2 span{display:block;white-space:nowrap} h1 .m{color:var(--main)}
+section{padding:92px 0}
+h2{font-size:22px;line-height:1.5;font-weight:600;margin-bottom:14px}
+p{text-wrap:pretty} p+p{margin-top:10px}
+.s{font-size:13px;line-height:1.7;opacity:.8}
+figure{margin-top:28px;border:1px solid rgba(31,59,112,.18);border-radius:22px;padding:20px}
+figcaption{font-size:13px;line-height:1.7;opacity:.8;margin-top:14px}
+table{width:100%;border-collapse:collapse;font-size:15px;line-height:1.5} th{font-weight:400;text-align:left}
+.ai td,.ai th{padding:11px 0;border-bottom:1px solid rgba(31,59,112,.12)} .ai td{font-weight:600} .ai td+td{font-weight:400;text-align:right}
+.ai th,.ai td{white-space:nowrap} .ai th:first-child{width:5.6em} .ai thead th{width:auto;font-size:13px;line-height:1.4;vertical-align:bottom;padding-top:0} .ai thead th:last-child{text-align:right;width:auto}
+.ai .d{color:var(--main)}
+.rep{table-layout:fixed;border-collapse:separate;border-spacing:4px;font-size:13px} .rep th:first-child{width:6.3em;line-height:1.35} .rep thead th{text-align:center;font-weight:400}
+.rep td{height:40px;border-radius:6px;background:rgba(31,59,112,.06)} .rep .a{background:rgba(31,59,112,.28)} .rep .b{background:var(--main)}
+.go{padding-bottom:72px} .btn{margin-top:28px}
+.btn{display:flex;width:fit-content;max-width:100%;align-items:center;justify-content:center;min-height:60px;padding:14px 24px;border-radius:16px;background:var(--main);color:var(--bg);font-weight:700;font-size:17px;line-height:1.4;text-decoration:none}
+.btn:focus-visible,a:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.go .s{margin-top:14px}
+.more{margin-top:18px;font-size:15px} .more a{color:var(--main);display:inline-flex;align-items:center;min-height:44px}
+footer{padding:28px 0 40px;font-size:13px;line-height:1.7}
+footer nav{display:flex;flex-wrap:wrap;gap:0 22px;margin-top:8px}
+footer a{color:var(--main);display:inline-flex;align-items:center;min-height:44px}
+@media(max-width:359px){.btn{font-size:15px;padding:14px 6px;width:100%}}
+@media(min-width:800px){
+ .hero{--rx:62%;--cx:100%} .hero::before{--ry:85%}
+ .name{font-size:20px;padding-top:36px}
+ section{padding:104px 0}
+ .two{display:grid;grid-template-columns:1fr 1.15fr;gap:64px;align-items:center} .two figure{margin:0}
+ h2{font-size:28px} .btn{font-size:19px;padding:14px 40px}
+}
+
+/* くわしいページだけ */
+.hero{min-height:0} .hero .wrap{padding-bottom:170px} h1{flex:none} h1 .t{margin:72px 0 18px;padding-bottom:0;font-size:clamp(31px,8.8vw,60px)} .hero::before{--ry:165px}
+.name a{color:inherit;text-decoration:none;display:inline-flex;align-items:center;min-height:44px} h1 .name{padding-top:14px}
+section{padding:60px 0} main section:first-child{padding-top:170px}
+.q{font-size:15px;font-weight:600;color:var(--main);margin-bottom:8px}
+blockquote{font-size:17px;font-weight:600;line-height:1.8}
+figure.app{padding:14px} figure.app img{display:block;width:100%;height:auto} figure.app img+img{margin-top:10px} figure.app figcaption{padding:0 8px 4px}
+ol{padding-left:1.5em} li+li{margin-top:8px} li::marker{color:var(--main);font-weight:700}
+.who p+p{margin-top:22px} .who p.q+h2{margin-bottom:20px}
+.pr{font-size:14px} .pr th,.pr td{padding:11px 0;border-bottom:1px solid rgba(31,59,112,.12);padding-left:8px;text-align:right;white-space:nowrap} .pr th:first-child{text-align:left;padding-left:0} .pr tbody th{font-weight:600} .pr thead th{font-size:12px}
+.faq{max-width:720px;border-top:1px solid rgba(31,59,112,.18)} details{border-bottom:1px solid rgba(31,59,112,.18)}
+summary{cursor:pointer;font-weight:600;padding:14px 0;min-height:44px} details p{padding-bottom:18px} details a{color:var(--main)}
+@media(min-width:800px){.hero::before{--ry:300px} section{padding:76px 0} .pr{font-size:16px} .pr thead th{font-size:13px} h1 .t{margin-top:110px}}
+@media(max-width:359px){figure{padding:16px 12px} .pr{font-size:13px} .pr thead th{font-size:11px}}
+</style>
+</head>
+<body>
+<header class="hero"><div class="wrap">
+<h1><span class="name"><a href="https://tradehitoiki-site.sugimon.workers.dev/">トレードひといき</a></span><span class="t"><span>エントリー前に、</span><span class="m">AIと環境認識する</span></span></h1>
+<p>いまの流れと価格の位置を、自分とAIの両方で確かめるiPhoneアプリです。</p>
+</div></header>
+<main>
+<section><div class="wrap two">
+<div><p class="q">AIは、何をしてくれる？</p><h2><span>複数の時間足を、</span><span>AIがまとめて見る</span></h2>
+<p>チャートの画像を1回に4枚まで送れます。AIは時間足ごとに、流れ、高値と安値の間の位置、ローソク足と移動平均線、見ておく位置を並べます。</p>
+<p>2枚以上なら、時間足の並びもまとめます。例のチャートでは、日足と4時間足の流れが食い違っています。その食い違いを、最後に1つの問いにして返します。</p></div><figure class="app">
+<img src="app-ai-frames.png" width="1086" height="710" alt="アプリの画面。4枚のチャートと、いまの価格の位置。月足は真ん中、週足は真ん中、日足は下寄り、4時間足は下寄り">
+<img src="app-ai-question.png" width="1086" height="875" loading="lazy" alt="アプリの画面。MTF分析。月足は約52,000から上昇した波の中で、いまの価格は波の中ほどです。週足も上昇波の中で、直近は押しています。日足は約61,000の安値を割らずに上昇波の中にいます。4時間足は約71,000から下降波が続き、いまの価格は安値の近くにあります。問い。4時間足は下降波の安値近く、日足は上昇波の中です。この並びを、どう見ますか？">
+<figcaption>アプリの画面の一部。日経225の4枚をAIが読んだ結果（2026年10月のチャート）</figcaption></figure>
+</div></section>
+<section><div class="wrap">
+<div><p class="q">買いか売りか、教えてくれる？</p><h2><span>方向は言わず、</span><span>読み取りを並べるAI</span></h2>
+<p>買い・売りのすすめも、上がる・下がるの予測も出しません。画像から読み取ったことだけを並べます。</p></div>
+</div></section>
+<section><div class="wrap">
+<div><p class="q">では、誰が決める？</p><h2><span>まず自分で環境認識。</span><span>AIはそのあと</span></h2>
+<ol><li>自分で、向きといまの位置を選ぶ</li><li>チャートの画像をAIに送る</li><li>自分の見方と、AIの読み取りを見比べる</li><li>買い・売り・様子見を、自分で選んで残す</li></ol></div>
+</div></section>
+<section class="who"><div class="wrap"><p class="q">誰が、なぜ作った？</p><h2><span>負けを、次のエントリーに</span><span>持ち込まない</span></h2>
+<p>焦ってエントリーして、大きく負けた。<br>損切りしたあと、すぐに取り返そうとした。<br>僕にも、そういうことがありました。</p>
+<p>意志だけでは、止まれない。<br>だから、通知で我に返るきっかけを。<br>AIの読み取りと見比べて、チャートを客観的に見る時間を。<br>レポートで、自分の癖に気づく手がかりを。</p>
+<p>次のトレードに活かせる土俵を、アプリで作りたかった。<br>負けたあとも、いつもの自分で次のチャートを見られるように。</p>
+<p class="s">トレードひといきを作った人</p></div></section>
+<section><div class="wrap">
+<div><p class="q">レポートは、何から作られる？</p><h2><span>届いた問いに答えて、</span><span>自分を記録する</span></h2>
+<p>相場の時間に、「今、感情で入ろうとしていませんか？」「損切り位置は決まっていますか？」のような問いが通知で届きます。</p>
+<p>答えは4つから選ぶだけです。OK、危なかった、やめた、ルール違反しそうだった。エントリーしなかったことも、記録に残ります。</p></div>
+</div></section>
+<section><div class="wrap two">
+<div><p class="q">レポートで、何が見える？</p><h2><span>崩れやすい曜日と時間を、</span><span>マス目で見る</span></h2>
+<p>「危なかった」「ルール違反しそうだった」と答えた回数を、曜日と時間帯ごとにまとめます。先週や先月の自分とも比べられます。</p>
+<p>傾向が出るのは、週に4回、月に15回ほど答えてからです。集計は端末の中だけで行い、損益の判定はしません。</p></div><figure class="app"><img src="app-report.png" width="1086" height="1070" loading="lazy" alt="アプリの画面。火曜の21〜1時（重なり）に3回。今週の危ない回答は、全部で6回。曜日と時間帯のマス目">
+<figcaption>アプリの週次レポートの一部（架空の記録）</figcaption></figure>
+</div></section>
+<section><div class="wrap two">
+<div><p class="q">いくら？</p><h2><span>AIもレポートも、</span><span>2週間無料で試せる</span></h2>
+<p>問いかけ、記録、自分で選ぶ環境認識は無料です。有料プランでは、AIで見られる枚数が増え、週次・月次のレポートも使えます。</p>
+<p><b>2週間の無料お試しは、はじめての方の1ヶ月のプランだけです。</b>6ヶ月のプランにはありません。</p>
+<p>お試しが終わると、選んだプランの料金がかかります。更新日の24時間前までに解約しない限り、自動で更新されます。</p></div><figure><table class="pr"><thead><tr><th scope="col">プラン</th><th scope="col">1ヶ月</th><th scope="col">6ヶ月</th><th scope="col">AIの枚数</th></tr></thead><tbody><tr><th scope="row">無料</th><td>¥0</td><td>—</td><td>月3枚</td></tr><tr><th scope="row">ライト</th><td>¥480</td><td>¥1,920</td><td>月30枚</td></tr><tr><th scope="row">スタンダード</th><td>¥980</td><td>¥3,900</td><td>月50枚</td></tr><tr><th scope="row">プロ</th><td>¥1,980</td><td>¥7,900</td><td>月100枚</td></tr></tbody></table><figcaption>税込。どの有料プランでも、レポートなどの機能は同じです。違うのは、AIの環境認識に使える枚数だけです。</figcaption></figure>
+</div></section>
+<section><div class="wrap"><p class="q">不安なことは？</p><h2><span>記録は端末の中。</span><span>登録はいらない</span></h2>
+<div class="faq"><details><summary>AIの読み取りは、間違えませんか？</summary><p>間違えることがあります。同じチャートでも、読み取りが変わることがあります。ご自身の見方と見比べる材料としてお使いください。</p></details><details><summary>送ったチャートの画像は、どうなりますか？</summary><p>同意して送ったときだけ、読み取りのために中継サーバーを通してAIの提供会社（Anthropic）に渡します。中継サーバーは画像を保存しません。口座番号や氏名は、隠してから選んでください。くわしくは<a href="https://tradehitoiki-site.sugimon.workers.dev/privacy">プライバシーポリシー</a>をご覧ください。</p></details><details><summary>アプリを消すと、記録はどうなりますか？</summary><p>端末の中の記録は、すべて消えます。元に戻すことはできません。</p></details><details><summary>問いかけは、いつ届きますか？</summary><p>平日の、設定でオンにした時間帯に届きます。東京・欧州・米国の時間から選べます。</p></details><details><summary>解約は、どうすればできますか？</summary><p>iPhoneの「設定」からご自身の名前、「サブスクリプション」、「トレードひといき」の順に進みます。アプリの設定からも同じ画面に進めます。</p></details><details><summary>Androidでも使えますか？</summary><p>いまはiPhone用のアプリだけです。</p></details></div></div></section>
+<section class="go"><div class="wrap"><h2><span>エントリー前に、</span><span>AIと環境認識する</span></h2>
+<p>はじめ方：手元のチャートの画像を1枚用意して、アプリを開きます。</p>
+<a class="btn" href="https://apps.apple.com/jp/app/id6785926075">チャートを1枚、無料でAIに見せる</a>
+<p class="s">無料は月3枚まで。App Store を開きます（iPhone用）</p></div></section>
+</main>
+<footer><div class="wrap">
+<p>トレードひといきは、投資の助言や売買の推奨を行うものではありません。AIの読み取りは、間違うことがあります。売買の判断はご自身で行ってください。</p>
+<nav><a href="https://tradehitoiki-site.sugimon.workers.dev/">トップ</a><a href="https://tradehitoiki-site.sugimon.workers.dev/support">サポート</a><a href="https://tradehitoiki-site.sugimon.workers.dev/privacy">プライバシーポリシー</a><a href="https://tradehitoiki-site.sugimon.workers.dev/terms">利用規約</a></nav>
+<p class="s">最終更新日：2026年12月24日</p>
+</div></footer>
+</body>
+</html>
